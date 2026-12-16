@@ -12,9 +12,9 @@ binding = "db"
 database_name = "email"
 database_id = "263868d8-7931-44b0-ba92-65d74401292d"
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"
+id = "34ede10964f549b5bd771d16e6b70022"
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
