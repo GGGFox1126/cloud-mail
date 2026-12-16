@@ -7,9 +7,10 @@ keep_vars = true
 enabled = true
 
 #[[d1_databases]]
-#binding = "db"			# D1 binding name; do not change
-#database_name = ""		# D1 database name
-#database_id = ""		# D1 database id
+[[d1_databases]]
+binding = "db"
+database_name = "email"
+database_id = "263868d8-7931-44b0-ba92-65d74401292d"
 
 #[[kv_namespaces]]
 #binding = "kv"			# KV binding name; do not change
